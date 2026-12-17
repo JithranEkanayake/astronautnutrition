@@ -8,6 +8,10 @@ We used `Sorting/all_greedy_menus_9N_uncapped_10000g_female_v6.ipynb` and `Sorti
 
 We used `Loop_Closure_and_ESM/calculate_ESM_and_loop_female_v12.py`, `Loop_Closure_and_ESM/calculate_ESM_and_loop_male_v12.py`, and `Loop_Closure_and_ESM/calculate_ESM_and_loop_NASA_v12.py` to calculate methane yield, PHB yield, ESM, loop closure, and ESM per percentage point of loop closure for the new menus and the three existing NASA menus. These calculations use six crew members and a total crew PHB demand of 200 g/day. The v12 scripts retain v11 output filenames.
 
+**System Requirements**
+
+Code was run on a MacBook Pro with Apple silicon (M2 Pro), a 12-core CPU, 32 GB of unified memory, and macOS Sequoia. The parallel processing scripts were specifically configured for macOS using Python’s spawn multiprocessing method. We recommend Python 3.12 or 3.13 with NumPy, pandas, PyArrow, tqdm, openpyxl, and Jupyter Notebook installed. Compatibility with other operating systems have not been established.
+
 **Data Tables**
 
 `Revised_Menus/NASA_Menus.xlsx` contains the crop masses and shipping inputs used in our calculations for the NASA Vegetarian, NASA Mixed, and BVAD menus.
