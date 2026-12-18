@@ -10,7 +10,7 @@ We used `Loop_Closure_and_ESM/calculate_ESM_and_loop_female_v12.py`, `Loop_Closu
 
 **System Requirements**
 
-Code was run on a MacBook Pro with Apple silicon (M2 Pro), a 12-core CPU, 32 GB of unified memory, and macOS Sequoia. The parallel processing scripts were specifically configured for macOS using Python’s spawn multiprocessing method. We recommend Python 3.12 or 3.13 with NumPy, pandas, PyArrow, tqdm, openpyxl, and Jupyter Notebook installed. Compatibility with other operating systems have not been established.
+We recommend that code should be run on a MacBook Pro with Apple silicon, containing at least an M2 Pro chip with a 12-core CPU, 32 GB of unified memory, and macOS version no older than Sequoia. The parallel processing scripts were specifically configured for macOS using Python’s spawn multiprocessing method. We recommend Python 3.12 or 3.13 with NumPy, pandas, PyArrow, tqdm, openpyxl, and Jupyter Notebook installed. Compatibility with other operating systems have not been established.
 
 **Data Tables**
 
